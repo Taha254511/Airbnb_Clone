@@ -106,5 +106,51 @@ AIRBNB_CLONE/
 ### Clone the Repository
 
 ```bash
-git clone https://github.com/YOUR_GITHUB_USERNAME/airbnb_clone.git
+git clone https://github.com/Taha254511/Airbnb_Clone.git
 ```
+### Navigate to the Project
+
+```bash
+cd airbnb_clone
+```
+### Install Dependencies
+
+```bash
+npm install
+```
+### Create a `.env` File
+
+```env
+ATLASDB_URL=your_mongodb_connection_string
+
+CLOUD_NAME=your_cloudinary_cloud_name
+CLOUD_API_KEY=your_cloudinary_api_key
+CLOUD_API_SECRET=your_cloudinary_api_secret
+
+SECRET=your_session_secret
+```
+### Run the Project
+```bash
+node app.js
+```
+Visit:
+
+```
+http://localhost:3000/listings
+```
+
+---
+## 🔮 Future Improvements
+
+- ❤️ Wishlist Feature
+- 💳 Payment Integration
+- 📅 Booking System
+- 🔍 Advanced Search & Filters
+- 👤 User Profiles
+- 📧 Email Notifications
+- 📊 Admin Dashboard
+
+---
+## 👨‍💻 Author
+
+**Taha Hussain**
